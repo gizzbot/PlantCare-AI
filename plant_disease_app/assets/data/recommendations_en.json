@@ -1,0 +1,61 @@
+﻿{
+  "Tomato___Bacterial_spot": {
+    "name": "Bacterial Spot",
+    "cause": "Bacterial infection.",
+    "actions": [
+      "Remove severely affected leaves when practical.",
+      "Avoid working with plants while leaves are wet.",
+      "Avoid overhead watering and improve air circulation.",
+      "Clean gardening tools between plants.",
+      "Seek local agricultural advice for suitable disease management."
+    ],
+    "prevention": "Use healthy seeds and seedlings, maintain field sanitation, and avoid excessive leaf wetness."
+  },
+  "Tomato___Early_blight": {
+    "name": "Early Blight",
+    "cause": "Fungal infection.",
+    "actions": [
+      "Remove heavily affected lower leaves.",
+      "Keep leaves as dry as possible.",
+      "Remove infected plant debris.",
+      "Maintain adequate spacing between plants.",
+      "Seek local agricultural advice for suitable disease management."
+    ],
+    "prevention": "Practise crop rotation, maintain field sanitation, and avoid prolonged leaf wetness."
+  },
+  "Tomato___Late_blight": {
+    "name": "Late Blight",
+    "cause": "Disease caused by Phytophthora infestans.",
+    "actions": [
+      "Remove and safely dispose of severely affected plant material.",
+      "Avoid overhead irrigation.",
+      "Monitor nearby plants for symptoms.",
+      "Improve air circulation.",
+      "Seek prompt local agricultural advice."
+    ],
+    "prevention": "Use healthy planting material, monitor crops regularly, and avoid prolonged leaf wetness."
+  },
+  "Tomato___Tomato_Yellow_Leaf_Curl_Virus": {
+    "name": "Tomato Yellow Leaf Curl Virus",
+    "cause": "Viral disease commonly transmitted by whiteflies.",
+    "actions": [
+      "Remove severely affected plants when advised by an agricultural expert.",
+      "Monitor plants for whiteflies.",
+      "Remove weeds that may host whiteflies.",
+      "Use suitable physical barriers where practical.",
+      "Seek local agricultural advice for integrated whitefly management."
+    ],
+    "prevention": "Use healthy seedlings, monitor whitefly populations, and maintain field sanitation."
+  },
+  "Tomato___healthy": {
+    "name": "Healthy",
+    "cause": "No target disease was identified by the model.",
+    "actions": [
+      "Continue regular plant monitoring.",
+      "Maintain balanced watering and nutrition.",
+      "Keep the growing area clean.",
+      "Inspect leaves regularly for new symptoms."
+    ],
+    "prevention": "Continue good crop-management practices and monitor for changes."
+  }
+}

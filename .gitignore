@@ -1,0 +1,39 @@
+
+# Python
+.venv/
+**/.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Flutter / Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+build/
+**/build/
+
+# Android generated files
+**/.gradle/
+android/local.properties
+**/local.properties
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.log
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# Older duplicate Streamlit script
+1.py

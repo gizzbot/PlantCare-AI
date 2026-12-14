@@ -1,0 +1,6 @@
+Class,Images,Valid Images,Average Candidate Area (%),Average Candidate Regions,Images With Candidates (%)
+Tomato___Bacterial_spot,150,150,3.824,9.17,98.67
+Tomato___Early_blight,150,150,6.454,21.33,100.0
+Tomato___healthy,150,150,3.259,18.31,79.33
+Tomato___Late_blight,150,150,5.528,12.92,98.67
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,150,150,5.448,20.73,99.33
